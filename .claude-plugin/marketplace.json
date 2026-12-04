@@ -1,0 +1,29 @@
+{
+  "name": "formularios-oposicion-a-la-ejecucion-escritos-y-documentos",
+  "owner": {
+    "name": "Derecho Virtual",
+    "url": "https://jurisprudenciator.lexiaipro.org"
+  },
+  "metadata": {
+    "description": "Oposición a la ejecución, tercerías y recursos en la ejecución — Recursos, Escritos de trámite, Comunicaciones y cartas y Actas, estatutos y escrituras · España (47 formularios). Para defenderse en la ejecución o discutir sus incidentes: oposición del ejecutado por motivos de fondo y procesales y su impugnación, tercerías de dominio y de mejor derecho, suspensión de la ejecución, nulidad de actuaciones y recursos contra las resoluciones de la ejecución. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "formularios-oposicion-a-la-ejecucion-escritos-y-documentos",
+      "source": "./",
+      "description": "Oposición a la ejecución, tercerías y recursos en la ejecución — Recursos, Escritos de trámite, Comunicaciones y cartas y Actas, estatutos y escrituras · España (47 formularios). Para defenderse en la ejecución o discutir sus incidentes: oposición del ejecutado por motivos de fondo y procesales y su impugnación, tercerías de dominio y de mejor derecho, suspensión de la ejecución, nulidad de actuaciones y recursos contra las resoluciones de la ejecución. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+      "version": "1.0.0",
+      "category": "legal",
+      "keywords": [
+        "jurisprudenciator",
+        "legal",
+        "españa",
+        "formularios",
+        "modelos",
+        "civil",
+        "ejecucion"
+      ]
+    }
+  ]
+}
